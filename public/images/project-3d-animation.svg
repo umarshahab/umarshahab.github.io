@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#18191E" />
+  <!-- Perspective floor grid -->
+  <g stroke="rgba(255,255,255,0.08)" stroke-width="1">
+    <line x1="400" y1="220" x2="60" y2="460" />
+    <line x1="400" y1="220" x2="210" y2="460" />
+    <line x1="400" y1="220" x2="400" y2="460" />
+    <line x1="400" y1="220" x2="590" y2="460" />
+    <line x1="400" y1="220" x2="740" y2="460" />
+    <line x1="170" y1="380" x2="630" y2="380" />
+    <line x1="250" y1="325" x2="550" y2="325" />
+    <line x1="315" y1="280" x2="485" y2="280" />
+  </g>
+  <!-- 3D wireframe monument / palace silhouette -->
+  <g stroke="#D6A66B" stroke-opacity="0.65" stroke-width="1.2">
+    <polygon points="400,115 495,180 495,285 305,285 305,180" fill="#101114" fill-opacity="0.7" />
+    <line x1="400" y1="115" x2="400" y2="285" stroke-opacity="0.35" />
+    <line x1="340" y1="180" x2="340" y2="285" stroke-opacity="0.4" />
+    <line x1="460" y1="180" x2="460" y2="285" stroke-opacity="0.4" />
+    <rect x="372" y="210" width="56" height="75" stroke="#E8E6E1" stroke-opacity="0.45" />
+  </g>
+  <!-- Orbital camera keyframe arc -->
+  <ellipse cx="400" cy="215" rx="220" ry="62" stroke="rgba(232,230,225,0.18)" stroke-dasharray="5 5" />
+  <circle cx="620" cy="215" r="5" fill="#D6A66B" />
+  <circle cx="180" cy="215" r="4" fill="#E8E6E1" fill-opacity="0.6" />
+  <text x="72" y="72" fill="#A5A5A5" font-family="monospace" font-size="12" letter-spacing="3">PROJECT 04 // BLENDER 3D STORYTELLING</text>
+  <text x="72" y="446" fill="#E8E6E1" font-family="Georgia, serif" font-size="22">Historical 3D Animation</text>
+</svg>
